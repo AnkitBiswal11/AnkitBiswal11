@@ -1,301 +1,286 @@
-<!-- ==================== ANIMATED HEADER BANNER ==================== -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:1e1b4b,100:0891b2&height=210&section=header&text=Ankit%20Biswal&fontSize=58&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Full-Stack%20(MERN)%20%E2%80%A2%20Backend%20%26%20APIs%20%E2%80%A2%20Applied%20AI%20%26%20ML&descSize=17&descAlignY=62&descColor=00d9ff" alt="Ankit Biswal Header" />
+<!-- ==================== EDITORIAL MASTHEAD ==================== -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:0b1120,55:0f172a,100:064e3b&height=175&section=header&text=Ankit%20Biswal&fontSize=56&fontColor=f8fafc&fontAlignY=40&animation=fadeIn&desc=Full-Stack%20Systems%20%20%7C%20%20Backend%20Architecture%20%20%7C%20%20Applied%20AI&descSize=16&descAlignY=67&descColor=2dd4bf" alt="Ankit Biswal" />
 
-<!-- ==================== TYPING SVG SUBTITLE ==================== -->
+<br/>
+
+<!-- ==================== TERMINAL TYPING BAR ==================== -->
 <a href="https://github.com/AnkitBiswal11">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&multiline=false&width=760&height=42&lines=B.Tech+CSE+%40+SUIIT+(CGPA+8.6)%E2%80%A2+2024%E2%80%932028;Full-Stack+MERN+%26+TypeScript+Engineer;Backend+Builder+%7C+Node.js+%E2%80%A2+FastAPI+%E2%80%A2+MySQL+%E2%80%A2+MongoDB;Applied+ML+%26+Local+LLM+Apps+%7C+Ollama+%E2%80%A2+Gemini+%E2%80%A2+Groq;Web+Development+Co-Lead+%40+AWS+Cloud+Club%2C+SUIIT" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2600&pause=900&color=2DD4BF&background=00000000&center=true&vCenter=true&width=700&height=32&lines=%24+whoami+%E2%86%92+Full-Stack+(MERN)+%26+TypeScript+Engineer;%24+focus+%E2%86%92+Backend+APIs+%C2%B7+Security+Hygiene+%C2%B7+Applied+AI;%24+stack+%E2%86%92+React+%C2%B7+Node.js+%C2%B7+FastAPI+%C2%B7+MongoDB+%C2%B7+MySQL;%24+ai+%E2%86%92+Ollama+(Qwen3+4B)+%C2%B7+Gemini+API+%C2%B7+Groq+AI;%24+dsa+%E2%86%92+Consistent+Problem-Solving+in+Java" alt="Terminal Intro" />
 </a>
 
-<br/>
-
-<!-- ==================== CONNECT & CONTACT BAR ==================== -->
+<!-- ==================== TOP ACTION BAR ==================== -->
 <p align="center">
   <a href="https://www.linkedin.com/in/ankit-biswal-052a69346">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0f172a?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
   </a>
   <a href="https://leetcode.com/u/Ankit_Biswal_/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+    <img src="https://img.shields.io/badge/LeetCode-0f172a?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" />
   </a>
   <a href="mailto:ankit999biswal@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-ankit999biswal%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
   </a>
-  <a href="tel:+916372391547">
-    <img src="https://img.shields.io/badge/Phone-%2B91_6372391547-0F766E?style=for-the-badge" alt="Phone" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=AnkitBiswal11&label=Profile+Views&color=7c3aed&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=AnkitBiswal11&label=VIEWS&style=for-the-badge&labelColor=064e3b&color=0f172a" alt="Profile Views" />
 </p>
 
 </div>
 
----
-
-### 👨‍💻 About Me
-
-<table>
-  <tr>
-    <td width="60%" valign="top">
-      <br/>
-      <ul>
-        <li>🎓 <b>B.Tech. in Computer Science &amp; Engineering</b> at <b>SUIIT, Burla, Sambalpur</b> (2024–2028) &bull; CGPA: <b>8.6</b></li>
-        <li>☁️ <b>Web Development Co-Lead</b> at <b>AWS Cloud Club, SUIIT</b> (2025–Present)</li>
-        <li>🛠️ Building secure, production-ready <b>MERN + TypeScript</b> web apps, <b>FastAPI + MySQL</b> backends, and <b>AI/ML</b> tools</li>
-        <li>🧩 Consistently sharpening <b>Data Structures &amp; Algorithms in Java</b> on <a href="https://leetcode.com/u/Ankit_Biswal_/">LeetCode</a></li>
-        <li>🏆 <b>SIH Internal Hackathon 2025 Qualifier</b> (<i>Smart Kishan</i>) &bull; Hack4Impact &bull; Hackverse</li>
-        <li>🎯 Focused on backend architecture, database design, security hygiene, and practical LLM engineering</li>
-      </ul>
-      <br/>
-    </td>
-    <td width="40%" valign="top">
-      <div align="center">
-        <br/>
-        <b>⚡ Quick Profile</b>
-        <br/><br/>
-        <img src="https://img.shields.io/badge/Status-Open_to_Internships-00C853?style=flat-square" alt="Status" />
-        <br/><br/>
-        <img src="https://img.shields.io/badge/Location-Odisha%2C_India-1e1b4b?style=flat-square" alt="Location" />
-        <br/><br/>
-        <img src="https://img.shields.io/badge/AWS_Cloud_Club-Web_Dev_Co--Lead-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS Cloud Club" />
-        <br/><br/>
-        <img src="https://img.shields.io/badge/Core_Focus-MERN_%7C_FastAPI_%7C_AI%2FML-0891b2?style=flat-square" alt="Core Focus" />
-        <br/><br/>
-        <img src="https://img.shields.io/badge/DSA_Language-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="DSA in Java" />
-        <br/><br/>
-      </div>
-    </td>
-  </tr>
-</table>
-
----
-
-### 🧰 Tech Stack & Engineering Arsenal
+<!-- ==================== SNAPSHOT METRICS ==================== -->
+> **Building software that holds up after the demo.** I engineer full-stack web applications, hardened REST backends, and practical ML/LLM pipelines — favoring clear API contracts, measurable evaluations, and honest system boundaries over hype.
 
 <div align="center">
-  <!-- Visual Vector Icon Dock -->
+
+| Flagship Shipped Apps | Top ML Evaluation | Leadership | Focus Area |
+| :---: | :---: | :---: | :---: |
+| **`3` Live Builds**<br/><sub>Render · Streamlit · Vercel</sub> | **`99.23%` Accuracy**<br/><sub>`0.9994` ROC-AUC · `16` tests</sub> | **`AWS Cloud Club`**<br/><sub>Web Dev Co-Lead (`2025–2026`)</sub> | **`MERN + FastAPI + AI`**<br/><sub>Java for DSA &amp; OOP</sub> |
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:10b981,100:0d1117&height=3" alt="Divider" />
+
+## `01` · Flagship Builds
+
+*Expand any card below to inspect architecture choices, security checks, and engineering trade-offs.*
+
+### 01 — HealthVault
+**Full-Stack Clinical Record Vault & AI Health Platform**
+
+<p>
+  <a href="https://healthvault-mlin.onrender.com/"><img src="https://img.shields.io/badge/LIVE_DEMO-064e3b?style=flat-square&logo=render&logoColor=46E3B7" alt="Live Demo" /></a>
+  <a href="https://github.com/AnkitBiswal11/HealthVault"><img src="https://img.shields.io/badge/SOURCE_CODE-0f172a?style=flat-square&logo=github&logoColor=f8fafc" alt="Source Code" /></a>
+  <img src="https://img.shields.io/badge/9_Collections-0f172a?style=flat-square&labelColor=1e293b" alt="9 Collections" />
+  <img src="https://img.shields.io/badge/25%2B_Endpoints-0f172a?style=flat-square&labelColor=1e293b" alt="25+ Endpoints" />
+  <img src="https://img.shields.io/badge/3--Portal_RBAC-0f172a?style=flat-square&labelColor=1e293b" alt="3-Portal RBAC" />
+</p>
+
+Production MERN + TypeScript healthcare platform isolating **Patients**, **Admin-Verified Doctors**, and **Administrators** with zero-exposure file vaulting, digital prescriptions, a scannable **Emergency QR Medical ID**, and a rate-limited **Groq AI** report assistant.
+
+<p>
+  <img src="https://img.shields.io/badge/React-0f172a?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-0f172a?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Vite-0f172a?style=flat-square&logo=vite&logoColor=646CFF" alt="Vite" />
+  <img src="https://img.shields.io/badge/Tailwind-0f172a?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Node.js-0f172a?style=flat-square&logo=nodedotjs&logoColor=339933" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express-0f172a?style=flat-square&logo=express&logoColor=FFFFFF" alt="Express" />
+  <img src="https://img.shields.io/badge/MongoDB_Atlas-0f172a?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB Atlas" />
+  <img src="https://img.shields.io/badge/Cloudinary-0f172a?style=flat-square&logo=cloudinary&logoColor=3448C5" alt="Cloudinary" />
+  <img src="https://img.shields.io/badge/Groq_AI-0f172a?style=flat-square&labelColor=F55036" alt="Groq AI" />
+</p>
+
+<details>
+<summary><b>Inspect architecture &amp; engineering trade-offs</b></summary>
+
+<br/>
+
+* **Unified Render Express + Vite SPA:** Keeps native `10 MB` Multer uploads working (avoiding serverless `4.5 MB` caps), holds rate-limit counters in process memory (`30 req / 15 min` on `/api/auth`, `20 req / min` on `/api/ai/chat`), and eliminates cross-origin CORS overhead.
+* **Zero-Exposure Vault:** Inspects raw binary header magic bytes (`%PDF-`, JPEG `FF D8 FF`, PNG `89 50 4E 47`) before uploading to Cloudinary `type: 'authenticated'` under `healthvault/{patientId}`, then proxies bytes with `Cache-Control: private, no-store` only after verifying ownership or an active, non-cancelled appointment.
+* **Reasoning Token Budget Fix:** Configured Groq `openai/gpt-oss-120b` with `max_tokens: 2048` (instead of `1200`) so reasoning tokens do not truncate clinical explanations mid-sentence.
+* **Security & Governance:** Enforces `bcryptjs` (12 salt rounds), Helmet headers, startup assertion for a 32+ char `JWT_SECRET`, `isVerified: false` doctor approval gate, and persistent `AuditLog` analytics. *(Note: Render free-tier Singapore instance typically wakes via `/api/health` in ~30–45s after idling.)*
+
+</details>
+
+---
+
+### 02 — AI Fake News & Misinformation Analyzer
+**Leak-Audited ML Style Classifiers + Independent Gemini AI Critique**
+
+<p>
+  <a href="https://ai-fake-news-analyzer.streamlit.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-7f1d1d?style=flat-square&logo=streamlit&logoColor=FF4B4B" alt="Live Demo" /></a>
+  <a href="https://github.com/AnkitBiswal11/AI-Fake-News-Analyzer"><img src="https://img.shields.io/badge/SOURCE_CODE-0f172a?style=flat-square&logo=github&logoColor=f8fafc" alt="Source Code" /></a>
+  <img src="https://img.shields.io/badge/99.23%25_Acc-0f172a?style=flat-square&labelColor=1e293b" alt="99.23% Accuracy" />
+  <img src="https://img.shields.io/badge/50K_TF--IDF-0f172a?style=flat-square&labelColor=1e293b" alt="50K TF-IDF" />
+  <img src="https://img.shields.io/badge/16_Tests_Passing-0f172a?style=flat-square&labelColor=1e293b" alt="16 Tests" />
+</p>
+
+Dual-layer text analyzer comparing statistical writing-style classifiers against an independent **Gemini AI** review — surfacing uncertainty, misleading headlines, and claims worth verifying instead of pretending to fact-check.
+
+<p>
+  <img src="https://img.shields.io/badge/Python-0f172a?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/scikit--learn-0f172a?style=flat-square&logo=scikitlearn&logoColor=F7931E" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/Streamlit-0f172a?style=flat-square&logo=streamlit&logoColor=FF4B4B" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/Plotly-0f172a?style=flat-square&logo=plotly&logoColor=60A5FA" alt="Plotly" />
+  <img src="https://img.shields.io/badge/Gemini_API-0f172a?style=flat-square&logo=googlegemini&logoColor=8E75B2" alt="Google Gemini API" />
+</p>
+
+<details>
+<summary><b>Inspect leakage audit, benchmarks &amp; resilience checks</b></summary>
+
+<br/>
+
+* **Leakage Audit (ISOT 2015–2018):** Dropped `subject` (no class overlap) and `date`, removed `5,628` duplicate articles, and stripped `21,106` Reuters datelines/mentions in the first 60 characters of `True.csv` down to `0`.
+* **Benchmarks (7,642 test samples):** Passive Aggressive (`SGDClassifier` PA-I, replacing removed `PassiveAggressiveClassifier` in `scikit-learn 1.10.0`) reached **99.23%** accuracy (`0.9994` ROC-AUC, `0.9910 ± 0.0003` 5-fold CV F1, `59` mistakes); Logistic Regression reached **98.65%** (`0.9987` ROC-AUC, `103` mistakes).
+* **Safety & Fallbacks:** `google-genai` (`gemini-3.5-flash-lite`, `store=False`) with Pydantic schemas drops cleanly into ML-only mode on missing/invalid keys. `newspaper3k` blocks localhost, private/loopback IPs, and non-HTTP URLs; exports downloadable `fpdf2` reports (verified `2,091-byte` output) and keeps the latest 25 checks.
+* **Honest Scope:** Reflects 2015–2018 political writing styles without live web fact-checking.
+
+</details>
+
+---
+
+### 03 — AI Career Copilot
+**7-Module Career Intelligence Platform with Local LLM Inference**
+
+<p>
+  <a href="https://ai-career-copilot-ycga.vercel.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-0f172a?style=flat-square&logo=vercel&logoColor=FFFFFF" alt="Live Demo" /></a>
+  <a href="https://github.com/AnkitBiswal11/ai-career-copilot"><img src="https://img.shields.io/badge/SOURCE_CODE-0f172a?style=flat-square&logo=github&logoColor=f8fafc" alt="Source Code" /></a>
+  <img src="https://img.shields.io/badge/7_Modules-0f172a?style=flat-square&labelColor=1e293b" alt="7 Modules" />
+  <img src="https://img.shields.io/badge/Qwen3_4B_Local-0f172a?style=flat-square&labelColor=1e293b" alt="Qwen3 4B Local" />
+  <img src="https://img.shields.io/badge/MySQL_%2B_FastAPI-0f172a?style=flat-square&labelColor=1e293b" alt="MySQL + FastAPI" />
+</p>
+
+End-to-end workspace unifying **Auth, Resume Parsing, JD Matching, Skill-Gap Benchmarking, Career Roadmaps, Mock Interviews, and Contextual AI Coaching** over a modular relational backend with zero-token-cost local inference.
+
+<p>
+  <img src="https://img.shields.io/badge/React-0f172a?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-0f172a?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Vite-0f172a?style=flat-square&logo=vite&logoColor=646CFF" alt="Vite" />
+  <img src="https://img.shields.io/badge/TanStack_Router-0f172a?style=flat-square&labelColor=FF4154" alt="TanStack Router" />
+  <img src="https://img.shields.io/badge/Recharts-0f172a?style=flat-square&labelColor=22B5BF" alt="Recharts" />
+  <img src="https://img.shields.io/badge/FastAPI-0f172a?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/SQLAlchemy-0f172a?style=flat-square&logo=sqlalchemy&logoColor=D71F00" alt="SQLAlchemy" />
+  <img src="https://img.shields.io/badge/MySQL-0f172a?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Ollama-0f172a?style=flat-square&logo=ollama&logoColor=FFFFFF" alt="Ollama" />
+</p>
+
+<details>
+<summary><b>Inspect service layout &amp; local LLM design</b></summary>
+
+<br/>
+
+* **Modular Backend:** Separates `ai_service.py`, `skill_gap_service.py`, `interview_service.py`, and `coach_service.py` behind FastAPI (Python 3.14+), Uvicorn, and Pydantic validation.
+* **Relational Schema:** `User` links to `Resumes`, `Job Descriptions`, `Roadmaps → Stages → Items`, and `Interview Sessions → Questions` via SQLAlchemy + PyMySQL.
+* **Private Inference & Auth:** Runs **Ollama (`qwen3:4b`)** locally (`localhost:11434`) with structured JSON output contracts to bind AI responses straight into typed REST endpoints, protected by JWT and `pwdlib` password hashing.
+
+</details>
+
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:10b981,100:0d1117&height=3" alt="Divider" />
+
+## `02` · Skills & Technical Stack
+
+<div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,ts,py,java,c,html,css,react,vite,tailwind,bootstrap&perline=11&theme=dark" alt="Languages & Frontend Icons" />
+    <img src="https://skillicons.dev/icons?i=js,ts,py,java,c,html,css,react,vite,tailwind,bootstrap&perline=11&theme=dark" alt="Languages & Frontend" />
     <br/>
-    <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,mysql,postgres,sklearn,git,github,vscode,postman,vercel&perline=12&theme=dark" alt="Backend, DB, ML & Tool Icons" />
+    <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,mysql,postgres,supabase,sklearn,git,github,vscode,postman&perline=12&theme=dark" alt="Backend, DB, ML & Tools" />
   </a>
 </div>
 
 <br/>
 
-<table>
-  <tr>
-    <td width="24%"><b>💻 Languages</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-      <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-      <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>🎨 Frontend &amp; Data Viz</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-      <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-      <img src="https://img.shields.io/badge/TanStack_Router-FF4154?style=for-the-badge&logo=react&logoColor=white" alt="TanStack Router" />
-      <img src="https://img.shields.io/badge/Recharts-22B5BF?style=for-the-badge&logo=react&logoColor=white" alt="Recharts" />
-      <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly" />
-      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-      <img src="https://img.shields.io/badge/CSS3-663399?style=for-the-badge&logo=css&logoColor=white" alt="CSS3" />
-      <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>⚙️ Backend &amp; APIs</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-      <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-      <img src="https://img.shields.io/badge/REST_APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="REST APIs" />
-      <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
-      <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic" />
-      <img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white" alt="Mongoose" />
-      <img src="https://img.shields.io/badge/Uvicorn-499848?style=for-the-badge&logo=python&logoColor=white" alt="Uvicorn" />
-      <img src="https://img.shields.io/badge/Multer-4E5D6C?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Multer" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>🗄️ Databases &amp; Storage</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/MongoDB_Atlas-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB Atlas" />
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/PyMySQL-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="PyMySQL" />
-      <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>🤖 AI &amp; Machine Learning</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-      <img src="https://img.shields.io/badge/Google_Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini API" />
-      <img src="https://img.shields.io/badge/Groq_AI-F55036?style=for-the-badge&logo=groq&logoColor=white" alt="Groq AI" />
-      <img src="https://img.shields.io/badge/Ollama_(Qwen3_4B)-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
-      <img src="https://img.shields.io/badge/TF--IDF-2B5B84?style=for-the-badge&logo=python&logoColor=white" alt="TF-IDF" />
-      <img src="https://img.shields.io/badge/Structured_JSON-1E293B?style=for-the-badge&logo=json&logoColor=white" alt="Structured JSON" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>🔐 Security &amp; Auth</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
-      <img src="https://img.shields.io/badge/Helmet-2E3440?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Helmet" />
-      <img src="https://img.shields.io/badge/bcryptjs-338033?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="bcryptjs" />
-      <img src="https://img.shields.io/badge/pwdlib-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="pwdlib" />
-      <img src="https://img.shields.io/badge/Rate_Limiting-B91C1C?style=for-the-badge" alt="Rate Limiting" />
-      <img src="https://img.shields.io/badge/RBAC-0F766E?style=for-the-badge" alt="RBAC" />
-      <img src="https://img.shields.io/badge/Magic--Byte_Validation-4338CA?style=for-the-badge" alt="Magic-Byte Validation" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>☁️ Tools &amp; Cloud</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-      <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge" alt="VS Code" />
-      <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
-      <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render" />
-      <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-      <img src="https://img.shields.io/badge/Streamlit_Cloud-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit Cloud" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>🧠 Core CS</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/DSA_(Java)-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="DSA in Java" />
-      <img src="https://img.shields.io/badge/OOP-1F2937?style=for-the-badge" alt="OOP" />
-      <img src="https://img.shields.io/badge/MVC_Architecture-334155?style=for-the-badge" alt="MVC Architecture" />
-      <img src="https://img.shields.io/badge/System_%26_API_Design-0E7490?style=for-the-badge" alt="System & API Design" />
-    </td>
-  </tr>
-</table>
+| Layer | Technologies &amp; Official Logos |
+| :--- | :--- |
+| **Languages** | <img src="https://img.shields.io/badge/JavaScript-0f172a?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" /> <img src="https://img.shields.io/badge/TypeScript-0f172a?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" /> <img src="https://img.shields.io/badge/Python-0f172a?style=flat-square&logo=python&logoColor=3776AB" alt="Python" /> <img src="https://img.shields.io/badge/Java_(DSA)-0f172a?style=flat-square&logo=openjdk&logoColor=ED8B00" alt="Java" /> <img src="https://img.shields.io/badge/C-0f172a?style=flat-square&logo=c&logoColor=A8B9CC" alt="C" /> <img src="https://img.shields.io/badge/SQL-0f172a?style=flat-square&logo=mysql&logoColor=4479A1" alt="SQL" /> |
+| **Frontend &amp; Viz** | <img src="https://img.shields.io/badge/React.js-0f172a?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/Vite-0f172a?style=flat-square&logo=vite&logoColor=646CFF" alt="Vite" /> <img src="https://img.shields.io/badge/Tailwind_CSS-0f172a?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" /> <img src="https://img.shields.io/badge/TanStack_Router-0f172a?style=flat-square&labelColor=FF4154" alt="TanStack Router" /> <img src="https://img.shields.io/badge/Bootstrap-0f172a?style=flat-square&logo=bootstrap&logoColor=7952B3" alt="Bootstrap" /> <img src="https://img.shields.io/badge/HTML5-0f172a?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-0f172a?style=flat-square&logo=css&logoColor=663399" alt="CSS3" /> <img src="https://img.shields.io/badge/Plotly-0f172a?style=flat-square&logo=plotly&logoColor=60A5FA" alt="Plotly" /> <img src="https://img.shields.io/badge/Recharts-0f172a?style=flat-square&labelColor=22B5BF" alt="Recharts" /> <img src="https://img.shields.io/badge/Streamlit-0f172a?style=flat-square&logo=streamlit&logoColor=FF4B4B" alt="Streamlit" /> |
+| **Backend &amp; APIs** | <img src="https://img.shields.io/badge/Node.js-0f172a?style=flat-square&logo=nodedotjs&logoColor=339933" alt="Node.js" /> <img src="https://img.shields.io/badge/Express.js-0f172a?style=flat-square&logo=express&logoColor=FFFFFF" alt="Express.js" /> <img src="https://img.shields.io/badge/FastAPI-0f172a?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI" /> <img src="https://img.shields.io/badge/Socket.IO-0f172a?style=flat-square&logo=socketdotio&logoColor=FFFFFF" alt="Socket.IO" /> <img src="https://img.shields.io/badge/SQLAlchemy-0f172a?style=flat-square&logo=sqlalchemy&logoColor=D71F00" alt="SQLAlchemy" /> <img src="https://img.shields.io/badge/Pydantic-0f172a?style=flat-square&logo=pydantic&logoColor=E92063" alt="Pydantic" /> <img src="https://img.shields.io/badge/Mongoose-0f172a?style=flat-square&logo=mongoose&logoColor=AA2929" alt="Mongoose" /> <img src="https://img.shields.io/badge/Uvicorn-0f172a?style=flat-square&logo=python&logoColor=499848" alt="Uvicorn" /> <img src="https://img.shields.io/badge/REST_APIs-0f172a?style=flat-square&logo=postman&logoColor=FF6C37" alt="REST APIs" /> |
+| **Databases &amp; Media** | <img src="https://img.shields.io/badge/MongoDB_Atlas-0f172a?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB Atlas" /> <img src="https://img.shields.io/badge/MySQL-0f172a?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL" /> <img src="https://img.shields.io/badge/PostgreSQL-0f172a?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Supabase-0f172a?style=flat-square&logo=supabase&logoColor=3ECF8E" alt="Supabase" /> <img src="https://img.shields.io/badge/Cloudinary-0f172a?style=flat-square&logo=cloudinary&logoColor=3448C5" alt="Cloudinary" /> <img src="https://img.shields.io/badge/PyMySQL-0f172a?style=flat-square&logo=python&logoColor=3776AB" alt="PyMySQL" /> |
+| **AI, ML &amp; Geo** | <img src="https://img.shields.io/badge/scikit--learn-0f172a?style=flat-square&logo=scikitlearn&logoColor=F7931E" alt="scikit-learn" /> <img src="https://img.shields.io/badge/Google_Gemini-0f172a?style=flat-square&logo=googlegemini&logoColor=8E75B2" alt="Google Gemini API" /> <img src="https://img.shields.io/badge/Ollama_(Qwen3)-0f172a?style=flat-square&logo=ollama&logoColor=FFFFFF" alt="Ollama" /> <img src="https://img.shields.io/badge/Groq_AI-0f172a?style=flat-square&labelColor=F55036" alt="Groq AI" /> <img src="https://img.shields.io/badge/Structured_JSON-0f172a?style=flat-square&logo=json&logoColor=2dd4bf" alt="Structured JSON" /> <img src="https://img.shields.io/badge/Leaflet-0f172a?style=flat-square&logo=leaflet&logoColor=199900" alt="Leaflet" /> <img src="https://img.shields.io/badge/OpenStreetMap-0f172a?style=flat-square&logo=openstreetmap&logoColor=7EBC6F" alt="OpenStreetMap" /> <img src="https://img.shields.io/badge/PWA-0f172a?style=flat-square&logo=pwa&logoColor=5A0FC8" alt="PWA" /> |
+| **Security &amp; Auth** | <img src="https://img.shields.io/badge/JWT-0f172a?style=flat-square&logo=jsonwebtokens&logoColor=FB015B" alt="JWT" /> <img src="https://img.shields.io/badge/RBAC-0f172a?style=flat-square&labelColor=064e3b" alt="RBAC" /> <img src="https://img.shields.io/badge/Helmet-0f172a?style=flat-square&labelColor=064e3b" alt="Helmet" /> <img src="https://img.shields.io/badge/bcryptjs-0f172a?style=flat-square&labelColor=064e3b" alt="bcryptjs" /> <img src="https://img.shields.io/badge/pwdlib-0f172a?style=flat-square&labelColor=064e3b" alt="pwdlib" /> <img src="https://img.shields.io/badge/Rate_Limiting-0f172a?style=flat-square&labelColor=064e3b" alt="Rate Limiting" /> <img src="https://img.shields.io/badge/Magic--Byte_Checks-0f172a?style=flat-square&labelColor=064e3b" alt="Magic-Byte Validation" /> |
+| **Cloud &amp; Tooling** | <img src="https://img.shields.io/badge/Git-0f172a?style=flat-square&logo=git&logoColor=F05032" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-0f172a?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub" /> <img src="https://img.shields.io/badge/VS_Code-0f172a?style=flat-square&labelColor=007ACC" alt="VS Code" /> <img src="https://img.shields.io/badge/Postman-0f172a?style=flat-square&logo=postman&logoColor=FF6C37" alt="Postman" /> <img src="https://img.shields.io/badge/Render-0f172a?style=flat-square&logo=render&logoColor=46E3B7" alt="Render" /> <img src="https://img.shields.io/badge/Vercel-0f172a?style=flat-square&logo=vercel&logoColor=FFFFFF" alt="Vercel" /> <img src="https://img.shields.io/badge/Streamlit_Cloud-0f172a?style=flat-square&logo=streamlit&logoColor=FF4B4B" alt="Streamlit Cloud" /> <img src="https://img.shields.io/badge/AWS_Cloud_Club-0f172a?style=flat-square&logo=amazonwebservices&logoColor=FF9900" alt="AWS Cloud Club" /> |
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:10b981,100:0d1117&height=3" alt="Divider" />
 
-### 🚀 Featured Projects
+## `03` · Request-to-Intelligence Blueprint
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h4 align="center">🏥 HealthVault</h4>
-      <p align="center">
-        <a href="https://healthvault-mlin.onrender.com/"><img src="https://img.shields.io/badge/Live_Demo-0F766E?style=flat-square&logo=render&logoColor=white" alt="Live Demo" /></a>
-        <a href="https://github.com/AnkitBiswal11/HealthVault"><img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-      </p>
-      <p><b>Production MERN + TypeScript clinical record vault</b> with 3-portal RBAC (Patient, Admin-Verified Doctor, Admin), 9 MongoDB Atlas collections &amp; 25+ REST endpoints.</p>
-      <ul>
-        <li>Zero-exposure uploads (<code>≤10 MB</code>): magic-byte checks + Cloudinary <code>authenticated</code> stream proxy</li>
-        <li>Groq AI assistant (<code>openai/gpt-oss-120b</code>, <code>max_tokens: 2048</code>) &amp; scannable Emergency QR ID</li>
-        <li><code>bcryptjs</code>, Helmet, rate limits &amp; persistent <code>AuditLog</code> analytics</li>
-      </ul>
-      <p><sub><i>Note: Free-tier Render instance wakes in ~30–45s via <code>/api/health</code>.</i></sub></p>
-    </td>
-    <td width="33%" valign="top">
-      <h4 align="center">🔍 AI Fake News Analyzer</h4>
-      <p align="center">
-        <a href="https://ai-fake-news-analyzer.streamlit.app/"><img src="https://img.shields.io/badge/Live_Demo-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Live Demo" /></a>
-        <a href="https://github.com/AnkitBiswal11/AI-Fake-News-Analyzer"><img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-      </p>
-      <p><b>Dual-layer misinformation analyzer</b> pairing leak-audited TF-IDF classifiers with independent <b>Gemini AI</b> critiques instead of claiming definitive fact-checking.</p>
-      <ul>
-        <li><b>99.23%</b> accuracy (<code>0.9994</code> ROC-AUC, SGD PA-I) &amp; <b>98.65%</b> Logistic Regression on 50K features</li>
-        <li>Removed <b>5,628</b> duplicates &amp; <b>21,106</b> Reuters datelines before 5-fold CV</li>
-        <li><code>gemini-3.5-flash-lite</code>, SSRF-safe URL scraper, <code>fpdf2</code> export &amp; <b>16 automated tests</b></li>
-      </ul>
-    </td>
-    <td width="33%" valign="top">
-      <h4 align="center">🧭 AI Career Copilot</h4>
-      <p align="center">
-        <a href="https://ai-career-copilot-ycga.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
-        <a href="https://github.com/AnkitBiswal11/ai-career-copilot"><img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-      </p>
-      <p><b>7-module career intelligence platform</b> unifying resume parsing, JD matching, skill-gap scoring, roadmaps, mock interviews &amp; AI coaching.</p>
-      <ul>
-        <li>React + TypeScript + Vite + TanStack Router + Recharts frontend</li>
-        <li>Modular <b>FastAPI + SQLAlchemy + MySQL</b> API secured with JWT &amp; <code>pwdlib</code></li>
-        <li>Private local LLM inference via <b>Ollama (<code>qwen3:4b</code>)</b> with structured JSON outputs</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+```mermaid
+flowchart TB
+    A["Client Interfaces<br/>React + TS · Vite · Streamlit · PWA"] --> B["Security & Contract Gate<br/>JWT · RBAC · Rate Limits · Pydantic · Magic Bytes"]
+    B --> C["Service Layer<br/>Node.js / Express · FastAPI · Socket.IO"]
+    C --> D["Persistence & Private Vault<br/>MongoDB Atlas · MySQL · PostgreSQL · Cloudinary"]
+    C --> E["Statistical & Local ML<br/>TF-IDF · SGD PA-I · Ollama Qwen3 4B"]
+    C --> F["Cloud Inference & Telemetry<br/>Gemini API · Groq AI · Audit Logs · Plotly / Recharts"]
+    D --> G["Verified Output & Reports<br/>Streaming Docs · PDF Exports · Typed JSON APIs"]
+    E --> G
+    F --> G
 
-<p align="center">
-  <sub><b>Hackathon Builds:</b> <b>Smart Kishan</b> (SIH Internal Hackathon 2025 Qualifier) &bull; <b>Diabetes Prediction</b> (Hack4Impact) &bull; <b>Krishi-AI</b> (Hackverse)</sub>
-</p>
+    classDef client fill:#0b1220,stroke:#2dd4bf,stroke-width:1.5px,color:#f8fafc
+    classDef gate fill:#064e3b,stroke:#10b981,stroke-width:1.5px,color:#f8fafc
+    classDef core fill:#0f172a,stroke:#64748b,stroke-width:1.5px,color:#e2e8f0
+    classDef ai fill:#1c1917,stroke:#f59e0b,stroke-width:1.5px,color:#fef3c7
+    classDef out fill:#064e3b,stroke:#2dd4bf,stroke-width:2px,color:#f8fafc
 
----
+    class A client
+    class B gate
+    class C,D core
+    class E,F ai
+    class G out
+```
 
-### 📊 Dynamic GitHub & LeetCode Visualizations
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:10b981,100:0d1117&height=3" alt="Divider" />
+
+## `04` · Dynamic Telemetry & Visualizations
 
 <div align="center">
 
-<!-- GitHub Stats + Top Languages -->
+<!-- Stats + Donut Language Breakdown -->
 <p align="center">
   <a href="https://github.com/AnkitBiswal11">
-    <img height="175" src="https://github-readme-stats.vercel.app/api?username=AnkitBiswal11&show_icons=true&include_all_commits=true&theme=tokyonight&bg_color=0d1117&title_color=00d9ff&icon_color=7c3aed&text_color=e6edf3&border_color=30363d&rank_icon=github" alt="Ankit Biswal GitHub Stats" />
+    <img height="180" src="https://github-readme-stats.vercel.app/api?username=AnkitBiswal11&show_icons=true&include_all_commits=true&bg_color=0d1117&title_color=2dd4bf&icon_color=10b981&text_color=e2e8f0&border_color=1e293b&rank_icon=github" alt="Ankit Biswal GitHub Stats" />
   </a>
   <a href="https://github.com/AnkitBiswal11">
-    <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnkitBiswal11&layout=compact&langs_count=8&theme=tokyonight&bg_color=0d1117&title_color=00d9ff&text_color=e6edf3&border_color=30363d" alt="Top Languages" />
+    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnkitBiswal11&layout=donut&langs_count=7&bg_color=0d1117&title_color=2dd4bf&text_color=e2e8f0&border_color=1e293b" alt="Top Languages Donut Chart" />
   </a>
 </p>
 
-<!-- GitHub Streak Stats -->
+<!-- Contribution Streak -->
 <p align="center">
   <a href="https://github.com/AnkitBiswal11">
-    <img src="https://streak-stats.demolab.com/?user=AnkitBiswal11&theme=tokyonight&background=0D1117&border=30363D&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF&sideNums=E6EDF3&currStreakNum=FFFFFF&dates=8B949E" alt="GitHub Streak" />
+    <img src="https://streak-stats.demolab.com/?user=AnkitBiswal11&background=0D1117&border=1E293B&ring=10B981&fire=F59E0B&currStreakLabel=2DD4BF&sideLabels=94A3B8&sideNums=F8FAFC&currStreakNum=F8FAFC&dates=64748B" alt="GitHub Streak" />
   </a>
 </p>
 
-<!-- Live Contribution Activity Graph -->
+<!-- Commit Velocity Graph -->
 <p align="center">
   <a href="https://github.com/AnkitBiswal11">
-    <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=AnkitBiswal11&bg_color=0d1117&color=e6edf3&line=00d9ff&point=7c3aed&area=true&area_color=1e1b4b&border_color=30363d&hide_border=false&custom_title=Ankit%20Biswal's%20Contribution%20Activity" alt="Contribution Activity Graph" />
+    <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=AnkitBiswal11&bg_color=0d1117&color=e2e8f0&line=10b981&point=f59e0b&area=true&area_color=064e3b&border_color=1e293b&custom_title=Commit%20Velocity" alt="Commit Velocity Activity Graph" />
   </a>
 </p>
 
-<!-- Animated Contribution Snake (Activated by .github/workflows/snake.yml below) -->
+<!-- Animated Contribution Snake (powered by .github/workflows/snake.yml) -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AnkitBiswal11/AnkitBiswal11/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AnkitBiswal11/AnkitBiswal11/output/github-contribution-grid-snake.svg" />
-    <img width="96%" alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/AnkitBiswal11/AnkitBiswal11/output/github-contribution-grid-snake-dark.svg" />
+    <img width="96%" alt="Animated Contribution Snake" src="https://raw.githubusercontent.com/AnkitBiswal11/AnkitBiswal11/output/github-contribution-grid-snake-dark.svg" />
   </picture>
 </p>
 
 <br/>
 
-<!-- Live LeetCode Stats + Heatmap -->
-<h4>🧩 LeetCode Problem-Solving &amp; Heatmap</h4>
+<!-- LeetCode Stats & Submission Heatmap -->
 <a href="https://leetcode.com/u/Ankit_Biswal_/">
-  <img src="https://leetcard.jacoblin.cool/Ankit_Biswal_?theme=dark&font=JetBrains%20Mono&ext=heatmap&border=1&radius=12" alt="Ankit Biswal LeetCode Stats" />
+  <img src="https://leetcard.jacoblin.cool/Ankit_Biswal_?theme=dark&font=Fira%20Code&ext=heatmap&border=0&radius=12" alt="LeetCode Stats & Heatmap" />
 </a>
 
 </div>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:10b981,100:0d1117&height=3" alt="Divider" />
 
-### 🎓 Education & Leadership
+## `05` · Community & Contact
 
-| Milestone | Details | Timeline |
+| Role | Organization | Timeline |
 | :--- | :--- | :---: |
-| **B.Tech. in Computer Science & Engineering** | Sambalpur University Institute of Information Technology (SUIIT), Burla &bull; **CGPA: 8.6** | `2024 – 2028` |
-| **Web Development Co-Lead** | AWS Cloud Club, SUIIT | `2025 – Present` |
-| **SIH Internal Hackathon 2025** | Qualified at SUIIT &bull; Project: *Smart Kishan* | `2025` |
-| **Hack4Impact &amp; Hackverse** | Participant &bull; *Diabetes Prediction* &amp; *Krishi-AI* | `2024 – 2025` |
+| **Web Development Co-Lead** | AWS Cloud Club | `2025 – 2026` |
 
----
+<br/>
 
-<!-- ==================== ANIMATED FOOTER WAVE ==================== -->
 <div align="center">
-  <p><b>Always open to internships, open-source collaboration, and engineering conversations.</b></p>
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,55:1e1b4b,100:0d1117&height=120&section=footer" alt="Footer Wave" />
+  <p><b>Open to software engineering internships, backend/AI collaborations, and code reviews.</b></p>
+  <p>
+    <a href="https://www.linkedin.com/in/ankit-biswal-052a69346">
+      <img src="https://img.shields.io/badge/LinkedIn-ankit--biswal-0f172a?style=for-the-badge&labelColor=0A66C2&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="mailto:ankit999biswal@gmail.com">
+      <img src="https://img.shields.io/badge/Email-ankit999biswal%40gmail.com-0f172a?style=for-the-badge&labelColor=EA4335&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+    <a href="https://leetcode.com/u/Ankit_Biswal_/">
+      <img src="https://img.shields.io/badge/LeetCode-Ankit__Biswal__-0f172a?style=for-the-badge&labelColor=FFA116&logo=leetcode&logoColor=black" alt="LeetCode" />
+    </a>
+    <a href="https://github.com/AnkitBiswal11">
+      <img src="https://img.shields.io/badge/GitHub-AnkitBiswal11-0f172a?style=for-the-badge&labelColor=10b981&logo=github&logoColor=0d1117" alt="GitHub" />
+    </a>
+  </p>
+  <br/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:064e3b,100:0d1117&height=20&section=footer" alt="Footer Bar" />
 </div>
